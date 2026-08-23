@@ -1,0 +1,3 @@
+103,sami,cse,68,uyit,3.78
+1000060041,Farhan,ARCH,2022,SKD,2.91
+2024310529,Shahriar Khan Shayel,BBA,2022,SKD,3.5
