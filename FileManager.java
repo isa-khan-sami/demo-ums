@@ -93,7 +93,7 @@ public class FileManager {
                 }
             }
             if (found == false) {
-                System.out.println("Wrong student id!");
+                System.out.println("Courses not assinged yet.");
             }
         }
         catch(FileNotFoundException ex){
